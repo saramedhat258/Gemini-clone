@@ -1,16 +1,16 @@
-import './App.css'
-import Chat from './components/Chat'
-import Sidebar from './components/Sidebar'
+import "./App.css";
+import AppModal from "./components/AppModal";
+import Chat from "./components/Chat";
+import Sidebar from "./components/Sidebar";
 
 function App() {
   return (
-    <>
-      <div className='d-flex'>
-        <Sidebar />
-        <Chat/>
-      </div>
-    </>
-  )
+    <div className="app-shell">
+      <Sidebar />
+      <Chat />
+      <AppModal />
+    </div>
+  );
 }
 
-export default App
+export default App;
