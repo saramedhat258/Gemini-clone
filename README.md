@@ -1,6 +1,6 @@
 # Gemini Clone
 
-[Demo Video](https://drive.google.com/file/d/1iQ9QfcINbKxPokI9mnxEJu1ZmnB7Io8B/view?usp=sharing)
+[Demo](https://gemini-clone-alpha-ebon.vercel.app/)
 
 A modern, responsive Google Gemini web clone built with React, Vite, and the official `@google/genai` SDK, featuring a secure serverless API proxy, multimodal input (text, images, and voice), and persistent chat history.
 
